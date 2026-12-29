@@ -1,0 +1,92 @@
+2026-05-31 16:10:26,319 - plant_disease_detection - INFO - Unfroze 23 layers of the base model
+2026-05-31 16:10:26,339 - plant_disease_detection - INFO - Starting Phase 2 fine-tuning
+2026-05-31 18:18:59,148 - plant_disease_detection - INFO - Saved merged training history to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\training_history.json
+2026-05-31 18:18:59,215 - plant_disease_detection - INFO - Loading best saved model for final evaluation
+2026-05-31 18:19:03,202 - plant_disease_detection - INFO - Evaluating model on test dataset
+2026-05-31 18:20:09,068 - plant_disease_detection - INFO - Test loss: 0.1096, Test accuracy: 0.9649
+2026-05-31 18:21:29,887 - plant_disease_detection - INFO - Saved training curves to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\training_curves.png
+2026-05-31 18:21:30,784 - plant_disease_detection - INFO - Saved confusion matrix to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\confusion_matrix.png
+2026-05-31 18:21:30,830 - plant_disease_detection - INFO - Saved classification report to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\classification_report.txt
+2026-05-31 18:21:31,707 - plant_disease_detection - INFO - Saved top misclassified images to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\top10_misclassified.png
+2026-05-31 18:21:31,708 - plant_disease_detection - INFO - Training workflow completed successfully
+2026-05-31 18:22:19,918 - plant_disease_detection - ERROR - Failed to predict single image: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:22:19,918 - plant_disease_detection - CRITICAL - CLI execution failed: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\main.py", line 52, in main
+    result = model.predict_single(args.image)
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 565, in predict_single
+    _load_resources()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 550, in _load_resources
+    raise FileNotFoundError(f"Class names file not found at {config.CLASS_NAMES_PATH}")
+FileNotFoundError: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:24:58,579 - plant_disease_detection - ERROR - Failed to predict single image: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:24:58,579 - plant_disease_detection - CRITICAL - CLI execution failed: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\main.py", line 52, in main
+    result = model.predict_single(args.image)
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 565, in predict_single
+    _load_resources()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 550, in _load_resources
+    raise FileNotFoundError(f"Class names file not found at {config.CLASS_NAMES_PATH}")
+FileNotFoundError: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:26:42,303 - plant_disease_detection - ERROR - Failed to predict folder: Folder not found: data\PlantVillage\Tomato___healthy
+2026-05-31 18:26:42,304 - plant_disease_detection - CRITICAL - CLI execution failed: Folder not found: data\PlantVillage\Tomato___healthy
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\main.py", line 65, in main
+    csv_path = model.predict_folder(args.folder)
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 605, in predict_folder
+    raise NotADirectoryError(f"Folder not found: {folder}")
+NotADirectoryError: Folder not found: data\PlantVillage\Tomato___healthy
+2026-05-31 18:27:25,585 - plant_disease_detection - ERROR - Failed to predict single image: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:27:25,586 - plant_disease_detection - CRITICAL - CLI execution failed: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\main.py", line 52, in main
+    result = model.predict_single(args.image)
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 565, in predict_single
+    _load_resources()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\model.py", line 550, in _load_resources
+    raise FileNotFoundError(f"Class names file not found at {config.CLASS_NAMES_PATH}")
+FileNotFoundError: Class names file not found at C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\class_names.json
+2026-05-31 18:30:58,035 - plant_disease_detection - INFO - Loaded 15 class names
+2026-05-31 18:30:59,702 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-05-31 18:31:01,840 - plant_disease_detection - INFO - Predicted Tomato_healthy with confidence 99.98%
+2026-05-31 18:34:41,997 - plant_disease_detection - INFO - Loaded 15 class names
+2026-05-31 18:34:47,697 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-05-31 18:34:55,453 - plant_disease_detection - INFO - Predicted Tomato_healthy with confidence 99.98%
+2026-05-31 18:34:57,479 - plant_disease_detection - INFO - Saved prediction display to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\prediction_display.png
+2026-05-31 18:36:33,154 - plant_disease_detection - INFO - Loaded 15 class names
+2026-05-31 18:36:35,086 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-05-31 18:36:37,264 - plant_disease_detection - INFO - Predicted Potato___Early_blight with confidence 99.96%
+2026-05-31 18:36:37,690 - plant_disease_detection - INFO - Saved prediction display to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\prediction_display.png
+2026-06-05 15:50:04,149 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-05 15:50:09,657 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-05 15:50:16,036 - plant_disease_detection - INFO - Predicted Tomato_Bacterial_spot with confidence 99.11%
+2026-06-05 16:05:29,471 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-05 16:05:34,779 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-05 16:05:45,300 - plant_disease_detection - INFO - Predicted Pepper__bell___Bacterial_spot with confidence 100.00%
+2026-06-07 13:11:50,995 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-07 13:11:57,210 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-07 13:12:05,041 - plant_disease_detection - INFO - Predicted Tomato_healthy with confidence 100.00%
+2026-06-08 16:19:46,211 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-08 16:19:53,010 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-08 16:20:03,648 - plant_disease_detection - INFO - Predicted Pepper__bell___Bacterial_spot with confidence 100.00%
+2026-06-08 16:29:35,822 - plant_disease_detection - INFO - Predicted Tomato__Target_Spot with confidence 99.99%
+2026-06-09 12:20:50,968 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-09 12:20:57,722 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-09 12:21:08,363 - plant_disease_detection - INFO - Predicted Pepper__bell___Bacterial_spot with confidence 100.00%
+2026-06-09 12:29:45,646 - plant_disease_detection - INFO - Predicted Tomato__Tomato_mosaic_virus with confidence 99.93%
+2026-06-09 15:32:15,116 - plant_disease_detection - INFO - Loaded 15 class names
+2026-06-09 15:32:21,333 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-06-09 15:32:29,471 - plant_disease_detection - INFO - Predicted Potato___Late_blight with confidence 95.37%
+2026-07-21 11:38:17,762 - plant_disease_detection - INFO - Loaded 15 class names
+2026-07-21 11:38:19,830 - plant_disease_detection - INFO - Loaded trained model from C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\best_model.keras
+2026-07-21 11:38:22,158 - plant_disease_detection - INFO - Predicted Potato___healthy with confidence 99.53%
+2026-07-21 11:38:23,674 - plant_disease_detection - INFO - Saved prediction display to C:\Users\DELL\Documents\Master\Master_M2I\SEMESTRE 2\Deep Learning\Projets\MiniProjet_Semestre\plant-disease-detection\outputs\prediction_display.png
+2026-12-05 18:04:29,908 - plant_disease_detection - INFO - Starting training workflow
+2026-12-05 18:04:30,782 - plant_disease_detection - INFO - Saved 15 class names to C:\Users\hp\Desktop\Master 2025-2027\M2I-S3\AI agentique\ProjetFinal\plant-disease-detection\outputs\class_names.json
+2026-12-05 18:04:32,226 - plant_disease_detection - INFO - Dataset split sizes: train=13912, val=1739, test=1739
+2026-12-05 18:04:35,661 - plant_disease_detection - INFO - Built EfficientNetB0 model architecture
+2026-12-05 18:04:35,662 - plant_disease_detection - INFO - Starting Phase 1 training with frozen base model

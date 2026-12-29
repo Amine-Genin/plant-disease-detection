@@ -15,27 +15,16 @@ ENV/
 .claude/
 *.iml
 
-# Logs and temporary files
-*.log
-*.csv
+# Temporary files
 *.tmp
 *.temp
 
-# Model and data artifacts
-*.keras
-*.h5
+# Local environment secrets
+.env
+.env.*
+!.env.example
 
-# Output artifacts: keep image files only
-outputs/*
-!outputs/*.png
-!outputs/.gitkeep
-outputs/*.csv
-outputs/*.json
-outputs/*.txt
-outputs/*.log
-
-# Dataset files are large and are not committed here
-# data/PlantVillage/
+# Dataset, trained models, and training outputs are versioned
 
 # Notebook checkpoints
 .ipynb_checkpoints/
