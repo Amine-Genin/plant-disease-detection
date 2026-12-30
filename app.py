@@ -21,6 +21,7 @@ import ai_assistant
 import config
 import email_service
 import i18n
+import mobile_server
 
 VALID_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
@@ -895,6 +896,57 @@ def page_predict() -> None:
             _maybe_send_analysis_email(result, selected_image, Path(selected_image).name)
 
 
+@st.fragment(run_every=2)
+def _render_live_mobile_result() -> None:
+    """Auto-polling panel showing the latest photo & diagnosis sent from the phone."""
+    scan = mobile_server.load_latest_scan()
+    if not scan:
+        st.info(tr("mobile_waiting"))
+        return
+
+    st.success(tr("mobile_received", ts=scan.get("timestamp", "")))
+
+    result = {
+        "class": scan["class"],
+        "confidence_pct": scan["confidence_pct"],
+        "top3": scan["top3"],
+    }
+    image_path = scan.get("image_path", "")
+    image_name = scan.get("image_name", "mobile_leaf.jpg")
+
+    _store_last_prediction(result, image_name)
+
+    if Path(image_path).exists():
+        render_prediction_result(result, image_path, caption=f"📱 {image_name}")
+    else:
+        st.warning(f"Image introuvable : `{image_path}`")
+
+    # Auto-send email once per unique mobile scan if notifications are enabled
+    scan_id = scan.get("scan_id")
+    if scan_id and st.session_state.get("last_emailed_mobile_scan_id") != scan_id:
+        if st.session_state.get("email_enabled", False):
+            st.session_state["last_emailed_mobile_scan_id"] = scan_id
+            _maybe_send_analysis_email(result, image_path, image_name)
+
+
+def page_mobile_scanner() -> None:
+    st.markdown(f'<p class="section-header">{tr("mobile_header")}</p>', unsafe_allow_html=True)
+
+    mobile_url = mobile_server.ensure_mobile_server_running()
+    qr_png = mobile_server.generate_qr_png_bytes(mobile_url)
+
+    col_qr, col_guide = st.columns([1.1, 2])
+    with col_qr:
+        st.image(qr_png, caption=tr("mobile_qr_title"), width=240)
+    with col_guide:
+        st.success(f"{tr('mobile_server_active')} : `{mobile_url}`")
+        st.markdown(tr("mobile_steps"))
+        st.caption(tr("mobile_firewall_tip", port=config.MOBILE_SERVER_PORT))
+
+    st.markdown(f'<p class="section-header">{tr("mobile_live_header")}</p>', unsafe_allow_html=True)
+    _render_live_mobile_result()
+
+
 def page_performance() -> None:
     st.markdown(f'<p class="section-header">{tr("perf_header")}</p>', unsafe_allow_html=True)
 
@@ -1060,10 +1112,11 @@ def render_floating_chatbot() -> None:
 def main() -> None:
     render_top_language_bar()
 
-    nav_keys = ["home", "predict", "perf"]
+    nav_keys = ["home", "predict", "mobile", "perf"]
     nav_labels = {
         "home": tr("nav_home"),
         "predict": tr("nav_predict"),
+        "mobile": tr("nav_mobile"),
         "perf": tr("nav_perf"),
     }
 
@@ -1103,6 +1156,8 @@ def main() -> None:
         page_home()
     elif page == "predict":
         page_predict()
+    elif page == "mobile":
+        page_mobile_scanner()
     else:
         page_performance()
 

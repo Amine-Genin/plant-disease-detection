@@ -24,6 +24,7 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "nav_title": "🌿 Navigation",
         "nav_home": "🏠 Accueil",
         "nav_predict": "🔮 Prédiction",
+        "nav_mobile": "📱 Scanner Mobile",
         "nav_perf": "📊 Performances",
         "email_section": "📧 Notification Email",
         "email_toggle": "Envoyer les résultats par email",
@@ -117,12 +118,27 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "chart_curves_prefix": "Courbes de {metric}",
         "chart_epoch": "Époque",
         "loading_model": "Chargement du modèle…",
+        # Mobile scanner page
+        "mobile_header": "📱 Scanner depuis votre téléphone (QR Code)",
+        "mobile_qr_title": "Scannez ce QR Code",
+        "mobile_steps": (
+            "1. Connectez votre téléphone au **même Wi-Fi** que ce PC.  \n"
+            "2. **Scannez le QR code** avec la caméra de votre téléphone.  \n"
+            "3. Prenez la plante en photo dans le **carré caméra** et cliquez sur **Envoyer**.  \n"
+            "4. Le résultat s'affiche **en même temps** sur le téléphone et ici !"
+        ),
+        "mobile_server_active": "🟢 Serveur mobile actif",
+        "mobile_firewall_tip": "💡 Si la page ne charge pas sur le téléphone, autorisez le port `{port}` dans le Pare-feu Windows.",
+        "mobile_live_header": "📡 Résultat en direct du téléphone",
+        "mobile_waiting": "📡 En attente d'une photo envoyée depuis votre téléphone… (mise à jour automatique)",
+        "mobile_received": "📸 Dernière photo reçue du téléphone le **{ts}**",
     },
     "en": {
         # Navigation & Sidebar
         "nav_title": "🌿 Navigation",
         "nav_home": "🏠 Home",
         "nav_predict": "🔮 Prediction",
+        "nav_mobile": "📱 Mobile Scanner",
         "nav_perf": "📊 Performance",
         "email_section": "📧 Email Notification",
         "email_toggle": "Send results by email",
@@ -216,12 +232,27 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "chart_curves_prefix": "{metric} Curves",
         "chart_epoch": "Epoch",
         "loading_model": "Loading model…",
+        # Mobile scanner page
+        "mobile_header": "📱 Scan from Your Phone (QR Code)",
+        "mobile_qr_title": "Scan this QR Code",
+        "mobile_steps": (
+            "1. Connect your phone to the **same Wi-Fi** as this PC.  \n"
+            "2. **Scan the QR code** with your phone camera.  \n"
+            "3. Frame the plant leaf in the **camera square** and tap **Send**.  \n"
+            "4. The diagnosis appears **simultaneously** on your phone and right here!"
+        ),
+        "mobile_server_active": "🟢 Mobile server active",
+        "mobile_firewall_tip": "💡 If the page doesn't load on your phone, allow port `{port}` in Windows Firewall.",
+        "mobile_live_header": "📡 Live Result from Phone",
+        "mobile_waiting": "📡 Waiting for a photo from your phone… (auto-updating)",
+        "mobile_received": "📸 Latest photo received from phone on **{ts}**",
     },
     "ary": {
         # Navigation & Sidebar
         "nav_title": "🌿 القائمة",
         "nav_home": "🏠 الرئيسية",
         "nav_predict": "🔮 التشخيص",
+        "nav_mobile": "📱 سْكانير بالتليفون",
         "nav_perf": "📊 الأداء",
         "email_section": "📧 إرسال النتيجة بالإيميل",
         "email_toggle": "صيفط النتيجة للإيميل",
@@ -315,6 +346,20 @@ TRANSLATIONS: Dict[str, Dict[str, str]] = {
         "chart_curves_prefix": "منحنيات {metric}",
         "chart_epoch": "الدورة (Epoch)",
         "loading_model": "جاري تحميل الموديل…",
+        # Mobile scanner page
+        "mobile_header": "📱 صوّر النبتة من التيليفون (QR Code)",
+        "mobile_qr_title": "سكاني هاد الـ QR Code",
+        "mobile_steps": (
+            "1. كونيكطي التيليفون ديالك في **نفس الـ Wi-Fi** اللي فيه هاد البيسي.  \n"
+            "2. **سكاني الـ QR code** بالكاميرا ديال التيليفون.  \n"
+            "3. صوّر النبتة وسط **المربع ديال الكاميرا** وبرك على **صيفط وحلّل**.  \n"
+            "4. النتيجة غتطلع **في نفس الوقت** في التيليفون وهنا في الـ platform !"
+        ),
+        "mobile_server_active": "🟢 السيرفر ديال التيليفون خدام",
+        "mobile_firewall_tip": "💡 إلى ما بغاتش تحل الصفحة في التيليفون، سمح للـ port `{port}` في Windows Firewall.",
+        "mobile_live_header": "📡 النتيجة المباشرة من التيليفون",
+        "mobile_waiting": "📡 كنتسناو شي صورة تصيفطها من التيليفون… (كتتحدث أوتوماتيكياً)",
+        "mobile_received": "📸 آخر صورة وصلات من التيليفون بتاريخ **{ts}**",
     },
 }
 

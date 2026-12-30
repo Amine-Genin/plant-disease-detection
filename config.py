@@ -93,3 +93,11 @@ GMAIL_SENDER_EMAIL: str = os.getenv("GMAIL_SENDER_EMAIL", "mstaphagenin@gmail.co
 GMAIL_APP_PASSWORD: str = os.getenv("GMAIL_APP_PASSWORD", "").strip()
 SMTP_HOST: str = "smtp.gmail.com"
 SMTP_PORT: int = 465
+
+# ============================================================================
+# MOBILE SCANNER SERVER
+# ============================================================================
+MOBILE_SERVER_PORT: int = int(os.getenv("MOBILE_SERVER_PORT", "8502"))
+MOBILE_SCANS_DIR: Path = OUTPUTS_DIR / "mobile_scans"
+MOBILE_SCANS_DIR.mkdir(parents=True, exist_ok=True)
+MOBILE_LATEST_SCAN_PATH: Path = MOBILE_SCANS_DIR / "latest_scan.json"

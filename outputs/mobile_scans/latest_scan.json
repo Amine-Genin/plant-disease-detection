@@ -1,0 +1,31 @@
+{
+  "scan_id": "5577c7235f",
+  "timestamp": "2026-12-30 15:37:00",
+  "image_path": "C:\\Users\\hp\\Desktop\\Master 2025-2027\\M2I-S3\\AI agentique\\ProjetFinal\\plant-disease-detection\\outputs\\mobile_scans\\scan_5577c7235f.jpg",
+  "image_name": "scan_5577c7235f.jpg",
+  "class": "Potato___Late_blight",
+  "display": "Potato — Late blight",
+  "plant": "Potato",
+  "disease": "Late blight",
+  "confidence_pct": 0.9664809107780457,
+  "is_healthy": false,
+  "top3": [
+    {
+      "class": "Potato___Late_blight",
+      "display": "Potato — Late blight",
+      "confidence": 0.9664809107780457
+    },
+    {
+      "class": "Potato___Early_blight",
+      "display": "Potato — Early blight",
+      "confidence": 0.032517410814762115
+    },
+    {
+      "class": "Tomato_Late_blight",
+      "display": "Tomato Late blight — Healthy",
+      "confidence": 0.0005574741517193615
+    }
+  ],
+  "advice": "**Nabi 🌿** : Bonjour ! Je suis ta petite compagne verte et je vais t’aider à guérir ta pomme de terre qui lutte contre le mildiou tardif.  \n\n**🩺 Ce que j’ai**  \nUne tache sombre et humide sur les feuilles et les tubercules, typique du *Phytophthora infestans* (mildiou tardif).  \n\n**🚨 Gestes immédiats**  \n- Élimine et détruis les feuilles, tiges et tubercules infectés ; ne les composte pas.  \n- Réduis l’humidité : arrose le soir, aère le sol et espace les plants (≥ 30 cm).  \n\n**💊 Comment me traiter**  \n- **Bio** : pulvérise du purin d’ortie ou du bicarbonate de soude (2 g/L) tous les 5 jours.  \n- **Biologique certifié** : applique un produit à base de *Bacillus subtilis* ou de *Trichoderma* selon les recommandations du fabricant.  \n- **Ciblé** : si le problème persiste, utilise un fongicide à base de cuivre ou de mancozèbe ; respecte scrupuleusement la dose homologuée et les consignes de sécurité.  \n\n**🛡️ Prévention**  \n- Choisis des variétés résistantes au mildiou tardif et pratique la rotation des cultures (pas de solanacées > 2 ans).  \n- Applique un traitement préventif (bicarbonate ou produit biologique) dès les premières feuilles et avant les périodes de pluie prolongée.  ",
+  "lang": "fr"
+}

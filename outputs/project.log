@@ -111,3 +111,6 @@ FileNotFoundError: Class names file not found at C:\Users\DELL\Documents\Master\
 2026-12-30 14:49:15,795 - plant_disease_detection - INFO - Loaded 15 class names
 2026-12-30 14:49:18,596 - plant_disease_detection - INFO - Loaded trained model from C:\Users\hp\Desktop\Master 2025-2027\M2I-S3\AI agentique\ProjetFinal\plant-disease-detection\outputs\best_model.keras
 2026-12-30 14:49:21,202 - plant_disease_detection - INFO - Predicted Pepper__bell___Bacterial_spot with confidence 94.43%
+2026-12-30 15:37:23,747 - plant_disease_detection - INFO - Loaded 15 class names
+2026-12-30 15:37:26,878 - plant_disease_detection - INFO - Loaded trained model from C:\Users\hp\Desktop\Master 2025-2027\M2I-S3\AI agentique\ProjetFinal\plant-disease-detection\outputs\best_model.keras
+2026-12-30 15:37:30,484 - plant_disease_detection - INFO - Predicted Potato___Late_blight with confidence 96.65%
