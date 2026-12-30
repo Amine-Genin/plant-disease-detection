@@ -3,12 +3,16 @@ Configuration Module for Plant Disease Detection.
 Centralizes all hyperparameters, paths, and constants.
 """
 
+import os
 from pathlib import Path
+
+from dotenv import load_dotenv
 
 # ============================================================================
 # PATHS
 # ============================================================================
 BASE_DIR: Path = Path(__file__).parent
+load_dotenv(BASE_DIR / ".env")
 DATA_DIR: Path = BASE_DIR / "data" / "PlantVillage"
 OUTPUTS_DIR: Path = BASE_DIR / "outputs"
 
@@ -75,3 +79,17 @@ EARLY_STOPPING_MONITOR: str = "val_loss"
 # ============================================================================
 LOG_FORMAT: str = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
 LOG_LEVEL: str = "INFO"
+
+# ============================================================================
+# GROQ AI ASSISTANT
+# ============================================================================
+GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "").strip()
+GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b").strip()
+
+# ============================================================================
+# EMAIL NOTIFICATIONS (GMAIL SMTP)
+# ============================================================================
+GMAIL_SENDER_EMAIL: str = os.getenv("GMAIL_SENDER_EMAIL", "mstaphagenin@gmail.com").strip()
+GMAIL_APP_PASSWORD: str = os.getenv("GMAIL_APP_PASSWORD", "").strip()
+SMTP_HOST: str = "smtp.gmail.com"
+SMTP_PORT: int = 465
